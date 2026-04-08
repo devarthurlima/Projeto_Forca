@@ -38,3 +38,6 @@ Este é um projeto clássico de **Jogo da Forca** desenvolvido em Python. O dife
 1. **Clone o repositório:**
    ```bash
    git clone https://github.com/devarthurlima/Projeto_Forca.git
+
+2. **Execute o jogoo:**
+   > **Atenção:** Execute o comando `python forca/main.py` a partir da raiz do projeto clonado.
