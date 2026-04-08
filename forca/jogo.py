@@ -3,6 +3,7 @@ import databaseHandler as dH
 from random import choice
 import tkinter as tk
 from tkinter import messagebox, simpledialog
+import os
 
 def jogar_gui(app):
     # Limpar frame
@@ -12,7 +13,9 @@ def jogar_gui(app):
     # Carregar palavras
     lista_palavras = []
     try:
-        with open("forca/palavras.txt", 'r') as arquivo:
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        palavras_path = os.path.join(script_dir, '..', 'palavras.txt')
+        with open(palavras_path, 'r') as arquivo:
             for linha in arquivo:
                 palavra = linha.strip()
                 lista_palavras.append(palavra)
